@@ -379,7 +379,7 @@
   },
   {
     "no": "086",
-    "name": "Uncle Dusabe",
+    "name": "Mr. & Mrs. Dusabe Cyprian",
     "admits": 2,
     "codeHash": "a778908bae9911e588814332682288689e49c3f2ee3b04f125b34abe6f89542e"
   },
@@ -1879,7 +1879,7 @@
   },
   {
     "no": "454",
-    "name": "Mr. & Mrs. Aiga Frank",
+    "name": "Mr. & Mrs. Frank Uwamahoro",
     "admits": 2,
     "codeHash": "0f5c73adfb651a4514b7acbbe8acc453823548b6a0aa9fb92153baa3c5d3b3a5"
   },
@@ -1927,8 +1927,8 @@
   },
   {
     "no": "465",
-    "name": "Mr. Charles Benda",
-    "admits": 1,
+    "name": "Mr. & Mrs. Charles Benda",
+    "admits": 2,
     "codeHash": "9df8d2e9074bf03a7b28a936f43c3257c8630f42db211c925f43b7f3690fd9ec"
   },
   {
@@ -2160,12 +2160,6 @@
     "codeHash": "f4d9f3ae1eb820cb26fe8e30c0d6d7ccc503e12e458e5a5076df4731125a3fb4"
   },
   {
-    "no": "516",
-    "name": "Mr. & Mrs. Opio",
-    "admits": 2,
-    "codeHash": "d7be7107929647aff968b5585f757ce6b1bc0d00c9769f3c5a5147d6b36e477c"
-  },
-  {
     "no": "517",
     "name": "Brenda Irankunda",
     "admits": 1,
@@ -2212,5 +2206,23 @@
     "name": "Ivan Muziki",
     "admits": 1,
     "codeHash": "29f87300be1d98eafc95feb27d850f0d8c813f337ef43b4777d989f48e70394c"
+  },
+  {
+    "no": "526",
+    "name": "Sandra Shareen",
+    "admits": 1,
+    "codeHash": "be02bd156924fe8bf0da1ad3b78a216ca6b948169425e7d92c52540b7620597c"
+  },
+  {
+    "no": "527",
+    "name": "Kadarah Zaharah",
+    "admits": 1,
+    "codeHash": "01e96391813568d01fffbbf5d7b1e883a86684b24f7649bc083bef623e78122c"
+  },
+  {
+    "no": "528",
+    "name": "Mr. & Mrs. Omongot",
+    "admits": 2,
+    "codeHash": "404f09dab019ae242a155ec9a357cc5ad3b958eb658cca8d32bf662532f1d0a4"
   }
 ]
