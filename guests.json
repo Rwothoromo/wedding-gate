@@ -2224,5 +2224,11 @@
     "name": "Mr. & Mrs. Omongot",
     "admits": 2,
     "codeHash": "404f09dab019ae242a155ec9a357cc5ad3b958eb658cca8d32bf662532f1d0a4"
+  },
+  {
+    "no": "530",
+    "name": "Andrew Oduka",
+    "admits": 2,
+    "codeHash": "b88a5a0b2ed8b6ed08290f1c6a19527fe49fab7882fa9732f5c9cbddb2be2fab"
   }
 ]
