@@ -60,12 +60,6 @@
     "codeHash": "00c1dde791cd0b766aee1bd4b69217e35cb40dee86acaa5b455ef472fee545e6"
   },
   {
-    "no": "017",
-    "name": "Fred Yiga",
-    "admits": 1,
-    "codeHash": "a81889cb27db3fe9914bb1ff1ecb34905fa485e127db5d25df4dc26978fe1b19"
-  },
-  {
     "no": "019",
     "name": "Mr. & Mrs. Habib Sentongo",
     "admits": 2,
@@ -124,12 +118,6 @@
     "name": "Mr. & Mrs. Bruce Bigirwenkya",
     "admits": 2,
     "codeHash": "d9e3ad148077dfc63bb5d2c5735da3b4e1b084e0de49283a5a47a2f267aa96a3"
-  },
-  {
-    "no": "035",
-    "name": "Patrick Okeny",
-    "admits": 1,
-    "codeHash": "a4116db15c9d0d5cea31b32756b47cc073562fbe90b645a31d6e168f1f8b29d7"
   },
   {
     "no": "036",
@@ -402,18 +390,6 @@
     "codeHash": "6d1c1aac477f8f8c1caafeea28853841791c2209ba80dd4fc399256f3f9efc70"
   },
   {
-    "no": "120",
-    "name": "Martha Label",
-    "admits": 1,
-    "codeHash": "74d38f69a8c06b7aae4b1007ef5c7f995c4c63a8dd1d3ed83bbf41c69983985d"
-  },
-  {
-    "no": "122",
-    "name": "Martin Doya",
-    "admits": 1,
-    "codeHash": "5b1090ee017c5f924dfb4b3dd2a00ad19a32dfe7a7e819149632fbaad8c219bd"
-  },
-  {
     "no": "123",
     "name": "Martin Iradukunda",
     "admits": 1,
@@ -450,12 +426,6 @@
     "codeHash": "d45e45ff4775d5329377235d586e0face0b288fbb55fef3bf8fd921b09d8dd79"
   },
   {
-    "no": "139",
-    "name": "Reagan Muchwezi",
-    "admits": 1,
-    "codeHash": "290a16903990087448430445013f9c0a1004a10a4ecca0a982244c0cb7c8d290"
-  },
-  {
     "no": "142",
     "name": "Ruth Igiraneza",
     "admits": 1,
@@ -468,12 +438,6 @@
     "codeHash": "6761cca9d839eee45ac1981c3adf28f84454db4ffff88b1dad53dc03f6ca9d42"
   },
   {
-    "no": "147",
-    "name": "Sonia Ninsima",
-    "admits": 1,
-    "codeHash": "3f3c599e7e52ad858092914b9ce4835fecc9a05212226b99fb6e4a717de20576"
-  },
-  {
     "no": "148",
     "name": "Sumayyah Khadalah & Jay",
     "admits": 2,
@@ -484,18 +448,6 @@
     "name": "Titus",
     "admits": 1,
     "codeHash": "c3fff65df4066a2fbfee3fb8a3c70a1158d3c9cc3526a36a55f7e222e2f750aa"
-  },
-  {
-    "no": "150",
-    "name": "Tonny Masiga",
-    "admits": 1,
-    "codeHash": "0f9e65c1415ae3d3f05a13e6a6a19558229c303e61e011f5053fefc3edded7d0"
-  },
-  {
-    "no": "152",
-    "name": "Tony Turquise",
-    "admits": 1,
-    "codeHash": "54292f42f50a80a045ccf7bb2bbd841a83369c37616c73f17bf47ad54d5e5b3a"
   },
   {
     "no": "154",
@@ -606,12 +558,6 @@
     "codeHash": "1b1642882fbe4f1ad1dce01548dbca873df2d201edf8641540a6701e6bf5676f"
   },
   {
-    "no": "182",
-    "name": "Amulla Nyamutoro",
-    "admits": 1,
-    "codeHash": "c4c913bf3dd2df07d947726d221d66f538985fdea0236b414b9c4d9e708e7215"
-  },
-  {
     "no": "187",
     "name": "Aunt Christine Oduka",
     "admits": 1,
@@ -654,18 +600,6 @@
     "codeHash": "76a8925364c3b6584dc9ea4640b14d233e215dab8e55512675c856d2c443bcb8"
   },
   {
-    "no": "200",
-    "name": "Brian Onenchan",
-    "admits": 1,
-    "codeHash": "9054bbfbf6be9fd40d1bfbbd586dd83c422b3e67a8d86e9fe4c39938176f8df9"
-  },
-  {
-    "no": "201",
-    "name": "Cole Timothy Ochaya",
-    "admits": 1,
-    "codeHash": "4b02d543a7c64d246ae206022dc6d4dc2d593742fa5851666245df5e65291c33"
-  },
-  {
     "no": "202",
     "name": "Dr. & Mrs. Eliz Nassali State",
     "admits": 2,
@@ -678,28 +612,10 @@
     "codeHash": "374948f8148cb7e8d3520255037d27f66e371f9c436448ca4d1fe273f36dd604"
   },
   {
-    "no": "204",
-    "name": "Dr. Ntambi & Mrs. Sharon Kisa",
-    "admits": 2,
-    "codeHash": "8f9990437472b0974dc428d2a74d94f68a598a8ef4d798c95144224f14e3d690"
-  },
-  {
-    "no": "206",
-    "name": "Emma Wachal",
-    "admits": 1,
-    "codeHash": "8849bddf22b102658b6a6441faafb88a10e7f0c32c35d6c2769ba33617f4459c"
-  },
-  {
     "no": "207",
     "name": "Emmanuel Ukirwoth",
     "admits": 1,
     "codeHash": "0be7e0678fc0c5bd0af827063723a7ea2eece204ec2d11ef15d0263baa47636d"
-  },
-  {
-    "no": "208",
-    "name": "Favour Giramia",
-    "admits": 1,
-    "codeHash": "dce40f8b99f5c4ffbf4db9885a08e10858ab2c0364279607fac60e33fbe15955"
   },
   {
     "no": "210",
@@ -712,18 +628,6 @@
     "name": "Hon. & Mrs. D'Ujanga",
     "admits": 2,
     "codeHash": "1816d989144981f221ebbac867e8749a4ce53c54c762a592fad2eb91bf6f4751"
-  },
-  {
-    "no": "212",
-    "name": "Hope Vileru",
-    "admits": 1,
-    "codeHash": "08825d9d58ee008b0c645c0f8798222d1856f230a262c31b2da33ffe0c83f406"
-  },
-  {
-    "no": "213",
-    "name": "Jacob Drileba",
-    "admits": 1,
-    "codeHash": "cb94fb5bd38e518687f0a67b73d22d3308ba3e7c30d2acc1a5d63bdc8b823112"
   },
   {
     "no": "214",
@@ -852,12 +756,6 @@
     "codeHash": "a819eb8ad5ea8489cf0a8284ae18d5e15ae8a9c9a468dc4017e57c43a931ba8e"
   },
   {
-    "no": "243",
-    "name": "Mrs. Nancy Bedayika",
-    "admits": 2,
-    "codeHash": "dd2f51f55dd3b29901ad565648a135a8cb61b49c38192b8e8865f79020bc8c57"
-  },
-  {
     "no": "246",
     "name": "Pamela Kertho",
     "admits": 1,
@@ -898,12 +796,6 @@
     "name": "Uncle Peter & Mrs. Rita Abigaba",
     "admits": 2,
     "codeHash": "b83444d1e85f52b14346ed1ecfa463df257574cbb01402e161f4a7ccf1632096"
-  },
-  {
-    "no": "254",
-    "name": "Rita Kayeny",
-    "admits": 1,
-    "codeHash": "17e1ab604673dcb5db0db4d2a501fe71153481b24c2c7ba2563720922f093d48"
   },
   {
     "no": "255",
@@ -984,12 +876,6 @@
     "codeHash": "f985b7a683501e6e3f3ebd946ab2b3c043346dc8b2b763884f8fc6cb656050a7"
   },
   {
-    "no": "272",
-    "name": "Abdul Zahara",
-    "admits": 1,
-    "codeHash": "b3fecd4d6aff92e3902de0f8ac0fc1391ea0f2fc524a752acbf22d9a6b97da27"
-  },
-  {
     "no": "273",
     "name": "Allen Musimenta",
     "admits": 1,
@@ -1000,18 +886,6 @@
     "name": "Aminata Oduka",
     "admits": 1,
     "codeHash": "6c00872de58a41ccd7f004e45e631258a108337ee6b5edcb11fb707de6222019"
-  },
-  {
-    "no": "275",
-    "name": "Andrew Wilobo",
-    "admits": 2,
-    "codeHash": "e5c189840efad43b12674fff2a67d1292b69e525eef64fd90eebd60ee1f2fbcb"
-  },
-  {
-    "no": "277",
-    "name": "Bonface Thaa",
-    "admits": 1,
-    "codeHash": "05235407cb85d5e1117f211dc9c4aa580eb312720a7fc7be75135b278fcd13ca"
   },
   {
     "no": "278",
@@ -1026,28 +900,10 @@
     "codeHash": "2532da40bdb538cea2494bda40bee919cc2fa750ed52491f49e14bc01eb765a8"
   },
   {
-    "no": "280",
-    "name": "Catherine Namugambe",
-    "admits": 1,
-    "codeHash": "5a4335c96a37784eb1fade853dc98c100268b8a54121fb61520d1a57ae41ee75"
-  },
-  {
-    "no": "282",
-    "name": "Daniel Taleo",
-    "admits": 1,
-    "codeHash": "a3221799519d86eb7dba53ac00d58da3a236890c5ace0b4a0f303bb5894a3212"
-  },
-  {
     "no": "283",
     "name": "David Muhanguzi",
     "admits": 1,
     "codeHash": "45d693dde4131ccc9fbbd64413e7d6cdb32456838da5343ed2d6f8c6c26b1829"
-  },
-  {
-    "no": "285",
-    "name": "Derek Kayongo",
-    "admits": 1,
-    "codeHash": "73d9710d9c0a7063e8052890022c7ac22effa498fdf8b1d7525e595ee886a7c7"
   },
   {
     "no": "286",
@@ -1062,12 +918,6 @@
     "codeHash": "d000fe7e6acfb4959d1036ed9ffcba5699d7235287d4580b716aeb1da42d4f21"
   },
   {
-    "no": "291",
-    "name": "Emmy Pithua",
-    "admits": 2,
-    "codeHash": "b98d0583aa7aeb380a8ea2f3859fa6a590b4d8463a65976341a80a995a0f716c"
-  },
-  {
     "no": "292",
     "name": "Francis Rukundo",
     "admits": 1,
@@ -1080,40 +930,16 @@
     "codeHash": "5454745fde08b363a772c14ce2b11b99a42b5e8d8c4322f3b856958b68152511"
   },
   {
-    "no": "295",
-    "name": "Godwin Mwesigye",
-    "admits": 1,
-    "codeHash": "7ff9f4f3b9183e8b10438c4da0f5d66b49bffd2b30264d9e308fae509506d23d"
-  },
-  {
     "no": "296",
     "name": "Innocent Ofoyi",
     "admits": 1,
     "codeHash": "7cd6b098da3f7c82bcd46beb6a2b8f8d9592ec01b853ea838e5063f77432f815"
   },
   {
-    "no": "297",
-    "name": "Israel Nyakato",
-    "admits": 1,
-    "codeHash": "a2c0f28b457e648695775b8ecfa45da945b200e9f04d7710aedbf604617436ec"
-  },
-  {
     "no": "298",
     "name": "Mr. & Mrs. Ivan Ojiambo",
     "admits": 2,
     "codeHash": "543deb6f836cba3a20bd56f8835eab0b8b8b9154b5df2636985971010f37d830"
-  },
-  {
-    "no": "299",
-    "name": "Ivan Peter Mbwabwa & Beverley Lunkuse",
-    "admits": 2,
-    "codeHash": "4dbd609fe98f1db9f15633504f57d0ec7e233a4274c5f2006e3ab5b042ea216a"
-  },
-  {
-    "no": "300",
-    "name": "Jackline Nyangoma",
-    "admits": 1,
-    "codeHash": "66147ecb6b297f154909e6a45286c83e35b5ea18a418e24be7608ff7ab04d015"
   },
   {
     "no": "302",
@@ -1128,34 +954,10 @@
     "codeHash": "ba2d6ff103a485b85ddae755d946ecb3f65cfbe77d4a8d6a89d826630edc7f4e"
   },
   {
-    "no": "306",
-    "name": "Kelvin Kaboyo",
-    "admits": 1,
-    "codeHash": "72728ef5f387466b676ac1fb9fe13749b587c487a4829a6e04f2da1a28ce20d0"
-  },
-  {
     "no": "307",
     "name": "Ronnie Kyeyune",
     "admits": 1,
     "codeHash": "5f1078c2d3aa98b043598e44c230c1ff83b5ef307d2e598d772f77ac5b343e78"
-  },
-  {
-    "no": "310",
-    "name": "Marion Aber",
-    "admits": 2,
-    "codeHash": "74c13d587f5a110196dbc065d0103a9bccaa91f33a6c29efa288fbd6a0f291bd"
-  },
-  {
-    "no": "311",
-    "name": "Martin Lubwama Kigozi",
-    "admits": 1,
-    "codeHash": "da8123c0cfa51ae2e4c95d9126614c45e7a3af6a2fd649141f4cad5cbcde5872"
-  },
-  {
-    "no": "315",
-    "name": "Melchizedek",
-    "admits": 1,
-    "codeHash": "7e8524faa78f9da8a3be4db9ac54c54faa990c2320c9e67cfd2a4025cfeb3ac6"
   },
   {
     "no": "316",
@@ -1164,40 +966,10 @@
     "codeHash": "ec964d0ade055703440122a8457f4c88b89828a58af4378b2653c70c9940b560"
   },
   {
-    "no": "317",
-    "name": "Michael Hirya",
-    "admits": 2,
-    "codeHash": "32f7b536a167b05dcd0249dbaa76eb5b8521f7d5fd17550baa21797af01e7b83"
-  },
-  {
-    "no": "318",
-    "name": "Michael Opima",
-    "admits": 1,
-    "codeHash": "764d9546ab02a97cee943aff39a919ff6d3aa93defe00454eb244f52eb233e50"
-  },
-  {
-    "no": "319",
-    "name": "Mr. & Mrs. Michael Ssekitoleko",
-    "admits": 2,
-    "codeHash": "fa04465553f7381ef7e54a7f1e8f045b41920a9d76bce18b35ecb4dbd62ce865"
-  },
-  {
-    "no": "320",
-    "name": "Mr. & Mrs. Emmanuel Tushabe",
-    "admits": 2,
-    "codeHash": "4ddce31d363711f5fbabb18e63fe5ee0a971d89e6f5ec08e4add13e402ac7bdc"
-  },
-  {
     "no": "324",
     "name": "Mr. Chris & Mrs. Esther Balwanaki",
     "admits": 2,
     "codeHash": "08e56bb5b9567ba8035197e7562e18c7f65dd6068bdb6c269963ebb2a3bfeaf6"
-  },
-  {
-    "no": "325",
-    "name": "Mr. Chris & Mrs. Priscilla Ssebiranda",
-    "admits": 2,
-    "codeHash": "5527c82ca1e628d4880fa9a989965c4ff15c138c8868d614111e835d074192bd"
   },
   {
     "no": "326",
@@ -1236,40 +1008,16 @@
     "codeHash": "355f34e895c5187d965bec50083135a88ef4307a3ee9a18de25f0cc76d0533f8"
   },
   {
-    "no": "334",
-    "name": "Mr. & Mrs. Annie Igiraneza Mukiza",
-    "admits": 2,
-    "codeHash": "0d3d13a0104e0edfed62e3f19451b66184028cd92a55d250670ccdb310b36174"
-  },
-  {
-    "no": "335",
-    "name": "Mr. Aliu & Mrs. Destiny Gladys",
-    "admits": 2,
-    "codeHash": "51fa891b91b1f22092d93b30c9ec9041dce2b176f10d18b6c8fb7fbe86c655b4"
-  },
-  {
     "no": "341",
     "name": "Mrs. Stella Lugalambi",
     "admits": 2,
     "codeHash": "f5bd3a1b377490eaab7f9aac28bf02b74486ccb3bf759fc48bb699cb455b7d3e"
   },
   {
-    "no": "343",
-    "name": "Nicodemus Ojwee",
-    "admits": 1,
-    "codeHash": "74bd1959be32748676ae8a896a866336f5e82ef8863ce34e14de5c1ef9547ce6"
-  },
-  {
     "no": "345",
     "name": "Mr. & Mrs. Peter Paul Ntale",
     "admits": 2,
     "codeHash": "ef3c0a14b5fad331a65633287b913e608a8809382c44cb765459587adad6f1f8"
-  },
-  {
-    "no": "346",
-    "name": "Phillip Asedri",
-    "admits": 2,
-    "codeHash": "4e36b845bc464dc3660137d6b300679f14284d55d530a11371aed83f463c079d"
   },
   {
     "no": "347",
@@ -1308,12 +1056,6 @@
     "codeHash": "1396e3b1b72222ef4530395620c22b94f0c7b790dd3f98b4622ca4fd06534363"
   },
   {
-    "no": "359",
-    "name": "Tonny Kalisa",
-    "admits": 1,
-    "codeHash": "82ade4db63b6886b1ed5929ddf76e8b050d772fed3f5e3a90ab5ec5268e692b3"
-  },
-  {
     "no": "360",
     "name": "Vanessa Kokutona",
     "admits": 1,
@@ -1324,12 +1066,6 @@
     "name": "Winnie Santi",
     "admits": 1,
     "codeHash": "00871e30dbe2c818f911cfba936b2fdbd168d8d7a63a1d26e31aef929c00b1a4"
-  },
-  {
-    "no": "362",
-    "name": "Ziyal Amanya",
-    "admits": 1,
-    "codeHash": "46a837a8df9872d81d94a48165e47d2e20bb199fe3ecb6aa4f9c946ab53d052d"
   },
   {
     "no": "363",
@@ -1368,40 +1104,10 @@
     "codeHash": "a94b71234be10c94d4d5422b1bdd97067389747e382ba2e911675563765f5a65"
   },
   {
-    "no": "370",
-    "name": "Harrison Kangaho",
-    "admits": 1,
-    "codeHash": "45b6d5ffdb11d3f5526ff6712c9b0e99d42e73053557c0031415c77bdb78e487"
-  },
-  {
-    "no": "371",
-    "name": "Mr. & Mrs. Martin Mukama",
-    "admits": 2,
-    "codeHash": "1de0b8979e2b952c225e655e250b826483828a8d02726305e26f7f4dadc32729"
-  },
-  {
-    "no": "372",
-    "name": "May Micwemirungi",
-    "admits": 1,
-    "codeHash": "0a59d6162dd3b0f50e81247e3fef134fac7bd9ac6469698af21142c8e18c4772"
-  },
-  {
     "no": "373",
     "name": "Mr. & Mrs. Bright Niyonzima",
     "admits": 2,
     "codeHash": "f3ca3757ebdabb9a82d4329571b41aba8bafcc36be9949c2d9db6b934a4fed7c"
-  },
-  {
-    "no": "374",
-    "name": "Mr. Collins & Mrs. Rachael Nowamani",
-    "admits": 2,
-    "codeHash": "6181fb2b707b4c73dacd5acac3b1d6fbf54d81308374a2fc6fba899509f7dd05"
-  },
-  {
-    "no": "375",
-    "name": "Mr. Innocent Wonareeba",
-    "admits": 1,
-    "codeHash": "dbc3d695e503307ebf8c06d257c65b6ec02bc37a72d277caf90d10aa69fe603c"
   },
   {
     "no": "377",
@@ -1476,12 +1182,6 @@
     "codeHash": "c1511277f3d5423d53da24cfe44bd3d0387fd870213790d19fb5651ac5d6998f"
   },
   {
-    "no": "400",
-    "name": "Mr. & Mrs. Ivan Brian Byarugaba",
-    "admits": 2,
-    "codeHash": "52c78ee7eb36c5fbdb800715afc5c39b1b5d8f71a109a6a9227bbc25f35f8419"
-  },
-  {
     "no": "401",
     "name": "Mr. Simon & Mrs. Sharon Beloved",
     "admits": 2,
@@ -1516,18 +1216,6 @@
     "name": "Naomi Atwiine",
     "admits": 1,
     "codeHash": "3fa43fbde04c611888c30c1ecc130d11da2f31480841cddd9c601c838a86b459"
-  },
-  {
-    "no": "408",
-    "name": "Natalie Dorothy",
-    "admits": 1,
-    "codeHash": "9d8c2f86d05a83dbb18094541ab892ff363ad0108d33feaf50382bd9fe0a950a"
-  },
-  {
-    "no": "409",
-    "name": "Patricia Temba",
-    "admits": 1,
-    "codeHash": "bf8fb353652163af046e91d772f946add55977b73dadf42b3b0fdef937a20e67"
   },
   {
     "no": "410",
@@ -1578,24 +1266,6 @@
     "codeHash": "41fb24b980efefda9eb40696c710a03f947acf2e8e2573633148fa5607b82dbd"
   },
   {
-    "no": "419",
-    "name": "Rita Draru",
-    "admits": 1,
-    "codeHash": "6346e3ed1f401e3cc9daac770b1346b4afe5b033deb5d7f047ce5f41dca4ce58"
-  },
-  {
-    "no": "422",
-    "name": "Ruth Ojera",
-    "admits": 1,
-    "codeHash": "f17d6ed171b38c741050361ae62a0f1e82205ec477a3ec7b45b15669ad7157fb"
-  },
-  {
-    "no": "424",
-    "name": "Samalie Masimbi",
-    "admits": 1,
-    "codeHash": "85863d0024a818bd8f892db2ad2d0a069d8f9484d2ef218848491b0d50ae7b34"
-  },
-  {
     "no": "425",
     "name": "Sylvester Olowo",
     "admits": 2,
@@ -1644,34 +1314,10 @@
     "codeHash": "95b65147cac2b3e45ed82b36c17dbcbf8cfb696b22818e6b083a5771e48514ec"
   },
   {
-    "no": "438",
-    "name": "Benjamin Wacha",
-    "admits": 1,
-    "codeHash": "dbd00cd0a9d4a92bf2e09c1f9cbb9d5567caf586db55ced0b8f1917dd23cfbe3"
-  },
-  {
-    "no": "439",
-    "name": "Emmanuel Hian Ogwal",
-    "admits": 1,
-    "codeHash": "73b136d9ac7456dddad7af9576ff3de3a4f860de767f513cd9f8e902ae938165"
-  },
-  {
-    "no": "440",
-    "name": "Mr. & Mrs. Prossy Nakimera",
-    "admits": 2,
-    "codeHash": "f28542feccdd2c94633d195915cc090db8c8e536c84bd72e3e939ce7507499c7"
-  },
-  {
     "no": "441",
     "name": "Mr. & Mrs. Samuel Mpwanyi",
     "admits": 2,
     "codeHash": "8dd7b1ec57cd6aa6a8a8f0b6fa14d11474fd68e8a570ac3e217263631631ba17"
-  },
-  {
-    "no": "446",
-    "name": "Amulla Grace Omwonya",
-    "admits": 1,
-    "codeHash": "e27e22ddb2540aa53c2b24c9455e7666c0c7e4d7687bc7ad2738b113ae67a43b"
   },
   {
     "no": "447",
@@ -1684,12 +1330,6 @@
     "name": "Harriet Mavengina",
     "admits": 1,
     "codeHash": "722b9c6d52da1daceff1f29ae1693f6a0e2b09cdba72e548028245ba0e261aa6"
-  },
-  {
-    "no": "452",
-    "name": "Michaella Joy",
-    "admits": 1,
-    "codeHash": "bf47d01b9c5eaf963b80b1f4f27702eb912c4c73c35d6cb5a20e521a9238350d"
   },
   {
     "no": "453",
@@ -1770,12 +1410,6 @@
     "codeHash": "7bee368d10e68613152eb6c42849048712829f297c1cc86f2bb4b4dd86f7ec4b"
   },
   {
-    "no": "469",
-    "name": "Daniel Mukalere",
-    "admits": 1,
-    "codeHash": "31007ee407ec4926abe8be7552ff73a28d171341cac3c0c7d73f6b81275807c5"
-  },
-  {
     "no": "470",
     "name": "Pastors Joshua & Christine Mugabi",
     "admits": 2,
@@ -1800,18 +1434,6 @@
     "codeHash": "739642439d655cc7fbcef17c44ed4ab9f7beafd113e32925845d3452d6c1dd3a"
   },
   {
-    "no": "479",
-    "name": "Blessing Ingabire",
-    "admits": 1,
-    "codeHash": "679cf0c8957598df5295f92676a367b810e960b881f6b258c6f547403e8226eb"
-  },
-  {
-    "no": "481",
-    "name": "Faith Nakayiwa",
-    "admits": 1,
-    "codeHash": "15748acfb13823e6309be1fa79f4e621c08a9609a02ba870cf0a592e5a00d857"
-  },
-  {
     "no": "482",
     "name": "Jeremiah Kisa",
     "admits": 1,
@@ -1824,28 +1446,10 @@
     "codeHash": "873932c7adaf568b646e1d6e69067d1b81c29ec1323011c18cf2e91aa39d8671"
   },
   {
-    "no": "486",
-    "name": "Clifford Mugerwa",
-    "admits": 1,
-    "codeHash": "c316b7c4160d2558ff631167c26a37fad7b673e194e7b09f32daa064162dd1db"
-  },
-  {
-    "no": "489",
-    "name": "Arnold Katumba",
-    "admits": 1,
-    "codeHash": "8ae110c11542d120a942294e73433b5bfa59796815d56c54d176b4d163a64274"
-  },
-  {
     "no": "490",
     "name": "Mrs. Emily Agaba Kisakye",
     "admits": 2,
     "codeHash": "1713c05da4bf61720a66e54657617e1a121ea185f67b296f0adb5439a83f1a5e"
-  },
-  {
-    "no": "491",
-    "name": "May Lyton",
-    "admits": 1,
-    "codeHash": "ec772fb3692ddfb8062de11e9472fe24edb8cb48baf9c832dc358b384f015fcb"
   },
   {
     "no": "492",
@@ -1950,28 +1554,10 @@
     "codeHash": "342e2a6098dfa9d2df17c61e6fb44440ad3f334cab8b28a596feed877051f306"
   },
   {
-    "no": "512",
-    "name": "Edison Tayali Kizza",
-    "admits": 2,
-    "codeHash": "debba5f583d4d14d012f794f2488cb5fec56e3c39d472dbc5d5e64f4588b02ad"
-  },
-  {
     "no": "513",
     "name": "Phoebe Oyella",
     "admits": 1,
     "codeHash": "27d42e8f1e4fcbce6d7bc5594f1ae0cd6687a4a155950323b410e7b8e1bfc905"
-  },
-  {
-    "no": "514",
-    "name": "Uncle Justin Abok",
-    "admits": 2,
-    "codeHash": "505971deebcf3242ded865f72aaec52d6ed2ab17124d3961b0cc0c2e725bf883"
-  },
-  {
-    "no": "515",
-    "name": "Aunt Norah Fuathum",
-    "admits": 1,
-    "codeHash": "f4d9f3ae1eb820cb26fe8e30c0d6d7ccc503e12e458e5a5076df4731125a3fb4"
   },
   {
     "no": "517",
@@ -1996,12 +1582,6 @@
     "name": "Mr. & Mrs. Mugarura",
     "admits": 2,
     "codeHash": "6d829a837512100f6b8b4dfa209aa8654e438378659178efef9dc43f216f7438"
-  },
-  {
-    "no": "521",
-    "name": "Nelson Murungi Mwirumubi",
-    "admits": 1,
-    "codeHash": "46a5f0c0ae933132f006d7df1e4b1ea5a0cf021def3423f53a3be012a58b8806"
   },
   {
     "no": "522",
@@ -2032,11 +1612,5 @@
     "name": "Mr. & Mrs. Omongot",
     "admits": 2,
     "codeHash": "404f09dab019ae242a155ec9a357cc5ad3b958eb658cca8d32bf662532f1d0a4"
-  },
-  {
-    "no": "530",
-    "name": "Andrew Oduka",
-    "admits": 2,
-    "codeHash": "b88a5a0b2ed8b6ed08290f1c6a19527fe49fab7882fa9732f5c9cbddb2be2fab"
   }
 ]
