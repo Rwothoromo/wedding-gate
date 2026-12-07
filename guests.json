@@ -30,12 +30,6 @@
     "codeHash": "01f86dd321ce019ec7517390156ef75e2efcb7781d06f1362dcf1f6d0c51c9fd"
   },
   {
-    "no": "007",
-    "name": "Asa Lugada",
-    "admits": 1,
-    "codeHash": "c44f2faf7dcc73a05425f9de1089380305a5da44b57d6ea5f5f7dd96ff9f3ed0"
-  },
-  {
     "no": "008",
     "name": "Brian Kasigazi",
     "admits": 1,
@@ -756,12 +750,6 @@
     "codeHash": "18147714c14505b0b818458eb6f200b29a40acfa0cc93137b731e6d7413397d4"
   },
   {
-    "no": "197",
-    "name": "Babra Badaru",
-    "admits": 1,
-    "codeHash": "5444f7e82fc6f150b7daa972cc387c9d8323c8205beac033f8f16508edb8c9ed"
-  },
-  {
     "no": "199",
     "name": "Betty Okellowange",
     "admits": 1,
@@ -1248,12 +1236,6 @@
     "codeHash": "ba2d6ff103a485b85ddae755d946ecb3f65cfbe77d4a8d6a89d826630edc7f4e"
   },
   {
-    "no": "305",
-    "name": "Julie Hope Nyamungu",
-    "admits": 1,
-    "codeHash": "f94b7c86290bd74cb57f185997aec30ff6650012bae6a1811ebf42af6f2e3516"
-  },
-  {
     "no": "306",
     "name": "Kelvin Kaboyo",
     "admits": 1,
@@ -1552,12 +1534,6 @@
     "name": "Mr. Paul & Mrs. Desire Ekurot",
     "admits": 2,
     "codeHash": "eababf795c87986eceb478f0133eb0bc74c54afcddd32811e6b122fcbc75c7c2"
-  },
-  {
-    "no": "381",
-    "name": "Arnold Mukone",
-    "admits": 1,
-    "codeHash": "2bb1e2a98c0b865f75276744abefa1d5d8b34e733e87a0efb1a3fee67ae78f39"
   },
   {
     "no": "384",
