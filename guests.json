@@ -60,12 +60,6 @@
     "codeHash": "e5b08c4054357272b19ca486d80ebb162d5a170257ae5bddeeb936b3dead3e43"
   },
   {
-    "no": "014",
-    "name": "Donald Sibo",
-    "admits": 1,
-    "codeHash": "d9a727a88b00b4d8dc055caafd8925d405df0a53371aaf4bda4c9eaef589cf25"
-  },
-  {
     "no": "016",
     "name": "Mr. Farooq & Mrs. Shakira",
     "admits": 2,
@@ -1444,12 +1438,6 @@
     "name": "Sean Evans Nanjwenge",
     "admits": 2,
     "codeHash": "1396e3b1b72222ef4530395620c22b94f0c7b790dd3f98b4622ca4fd06534363"
-  },
-  {
-    "no": "358",
-    "name": "Mr. & Mrs. Timothy Kasasa",
-    "admits": 2,
-    "codeHash": "23f8a4cff275190d84fe3123d427922314b6115d9292d029ad4b8c7f27ef5250"
   },
   {
     "no": "359",
